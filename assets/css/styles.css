@@ -191,6 +191,7 @@ h3{font-size:var(--fs-xl)}
 .kv strong,.kv span{display:block}
 .kv strong{color:#f4a261;font-size:var(--fs-xs);margin-bottom:4px}
 .kv span{color:#e2e8f0;font-size:var(--fs-sm)}
+.info-card .kv span,.side-card .kv span{color:#334155}
 
 /* ===== MISC ===== */
 .num{font-size:var(--fs-xs);color:var(--brand);font-weight:800;text-transform:uppercase;letter-spacing:.14em;margin-bottom:10px}

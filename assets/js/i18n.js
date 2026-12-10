@@ -909,6 +909,10 @@
     florya_type: { tr:"Diş Kliniği", en:"Dental clinic", de:"Zahnklinik", fr:"Clinique dentaire", it:"Clinica dentale", es:"Clínica dental", ar:"عيادة أسنان", ru:"Стоматология" },
     florya_scope: { tr:"İç mimari tasarım, ölçülü çizim, 3B görselleştirme", en:"Interior design, measured drawings, 3D visualisation", de:"Innenarchitektur, Bemaßung, 3D-Visualisierung", fr:"Architecture intérieure, plans cotés, visualisation 3D", it:"Interior design, disegni quotati, visualizzazione 3D", es:"Interiorismo, planos acotados, visualización 3D", ar:"تصميم داخلي ورسومات مقاسة وتصور ثلاثي الأبعاد", ru:"Дизайн интерьера, обмерные чертежи, 3D-визуализация" },
     florya_status: { tr:"Tasarım tamamlandı", en:"Design completed", de:"Entwurf abgeschlossen", fr:"Conception terminée", it:"Progetto completato", es:"Diseño terminado", ar:"اكتمل التصميم", ru:"Проект завершён" },
+
+    // ---- mobilya + projeler (Eyes, 2 anahtar) ----
+    levent_ergo: { tr:"Salonda kullanılan sandalye: Ergo (AY-1003) →", en:"Chair used in the dining hall: Ergo (AY-1003) →", de:"Im Saal verwendeter Stuhl: Ergo (AY-1003) →", fr:"Chaise utilisée en salle : Ergo (AY-1003) →", it:"Sedia usata in sala: Ergo (AY-1003) →", es:"Silla usada en el salón: Ergo (AY-1003) →", ar:"الكرسي المستخدم في الصالة: Ergo (AY-1003) ←", ru:"Стул в зале: Ergo (AY-1003) →" },
+    mob_kullanildi: { tr:"Kullanıldığı proje", en:"Used in project", de:"Verwendet im Projekt", fr:"Utilisée dans le projet", it:"Usata nel progetto", es:"Usada en el proyecto", ar:"استُخدم في المشروع", ru:"Использован в проекте" },
   };
   for (const key in EXTRA) {
     for (const lng in EXTRA[key]) {
