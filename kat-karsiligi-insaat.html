@@ -52,7 +52,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 12px rgba(214,119,42,.35);
+    box-shadow: 0 4px 12px rgba(138,109,69,.35);
   }
   .step-card h3 { font-size:var(--fs-md); margin: 0 0 10px; padding-top: 6px; }
   .step-card p  { font-size:var(--fs-sm); color: var(--muted); margin: 0; line-height: 1.65; }
@@ -64,7 +64,7 @@
     font-size:var(--fs-sm);
   }
   .ratio-table th {
-    background: #0f172a;
+    background: #2b2a28;
     color: white;
     font-weight: 700;
     padding: 14px 18px;
@@ -114,7 +114,7 @@
 
   /* CTA */
   .cta-band {
-    background: linear-gradient(135deg, #0f172a, #1e2e40);
+    background: linear-gradient(135deg, #2b2a28, #3a3936);
     border-radius:var(--r-lg); padding: 48px 40px;
     display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
   }
@@ -142,7 +142,7 @@
 <meta name="twitter:description" content="Kat karşılığı inşaat rehberi: oranlar, sözleşme maddeleri, süreç adımları. Aşkın Yapı kurumsal müteahhitlik deneyimi.">
 <meta name="twitter:image" content="https://xn--akninaatmimarlk-8kcm72ffa.com/assets/images/begendik-loft-hero.jpg">
 <link rel="icon" type="image/png" sizes="48x48" href="assets/images/favicon-48.png">
-<meta name="theme-color" content="#d6772a">
+<meta name="theme-color" content="#8a6d45">
 
 <script type="application/ld+json">
 {
@@ -208,21 +208,28 @@
   ]
 }
 </script>
+<!-- QF:KABUK_BAS --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/qf.css?v=20261211k1"><!-- /QF:KABUK_BAS -->
 </head>
 <body>
 
+<!-- QF:KABUK_UST -->
 <div class="topbar">
   <div class="container">
     <div class="left">
-      <span data-i18n="topbar_services">İnşaat · Yapı · Mimarlık · Müteahhitlik</span>
       <a href="tel:+905320606612">+90 532 060 66 12</a>
       <a href="tel:+447882747808">+44 7882 747808</a>
       <a href="mailto:info@aurasonicofficial.co.uk">info@aurasonicofficial.co.uk</a>
     </div>
-    <div class="right" style="display:flex;align-items:center;gap:16px;">
-      <span data-i18n="topbar_locations">Türkiye · Birleşik Krallık</span>
+    <div class="right">
+      <a href="mobilya.html" data-i18n="qa_btn_mobilya">Mobilya Kataloğu</a>
+      <a href="foto-video.html" data-i18n="nav_foto">Foto &amp; Video</a>
+      <a href="iletisim.html" data-i18n="nav_contact">İletişim</a>
       <div class="lang-switcher">
-        <button class="lang-btn" id="langToggle"><span id="currentFlag">🇹🇷</span><span id="currentLang">TR</span><span>▾</span></button>
+        <button class="lang-btn" id="langToggle">
+          <span id="currentFlag">🇹🇷</span>
+          <span id="currentLang">TR</span>
+          <span>▾</span>
+        </button>
         <div class="lang-dropdown" id="langDropdown">
           <a href="#" data-lang="tr" class="active"><span class="lang-flag">🇹🇷</span> Türkçe</a>
           <a href="#" data-lang="en"><span class="lang-flag">🇬🇧</span> English</a>
@@ -243,30 +250,63 @@
     <a class="brand" href="index.html"><picture><source srcset="assets/images/logo.webp" type="image/webp"><img src="assets/images/logo.png" alt="Aşkın Yapı logosu"></picture></a>
     <button class="nav-toggle" data-nav-toggle aria-label="Menüyü aç"><span></span><span></span><span></span></button>
     <nav class="main-nav" data-nav>
-      <a href="kurumsal.html" data-i18n="nav_corporate">Kurumsal</a>
-      <a href="faaliyet-alanlari.html" data-i18n="nav_services">Faaliyet Alanları</a>
-      <a href="projeler.html" data-i18n="nav_projects">Projeler</a>
-      <a href="mobilya.html" data-i18n="nav_mobilya">Mobilya</a>
-      <div class="nav-drop" data-drop>
+      <div class="nav-drop" data-drop data-bolum="mobilya">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" data-i18n="nav_mobilya">Mobilya</button>
+        <div class="nav-drop-menu iki">
+          <a href="mobilya.html" data-i18n="nav_tumu">Tüm koleksiyon</a>
+          <a href="mobilya.html?tip=sandalye" data-i18n="qa_c_sandalye">Sandalyeler</a>
+          <a href="mobilya.html?tip=masa" data-i18n="qa_c_masa">Masalar</a>
+          <a href="mobilya.html?tip=bar" data-i18n="qa_c_bar">Bar tabureleri</a>
+          <a href="mobilya.html?tip=sedir" data-i18n="qa_c_sedir">Sedir ve koltuklar</a>
+          <a href="mobilya.html?tip=takim" data-i18n="qa_c_takim">Takımlar</a>
+          <a href="mobilya.html?tip=okey" data-i18n="qa_c_okey">Okey masaları</a>
+          <a href="mobilya.html?mekan=dis" data-i18n="qa_b2_h">Bahçe & Teras</a>
+        </div>
+      </div>
+      <div class="nav-drop" data-drop data-bolum="mekan">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" data-i18n="qa_mek_eyebrow">Mekânlar</button>
+        <div class="nav-drop-menu iki">
+          <a href="mobilya.html?tip=sandalye" data-i18n="qa_m_kafe">Kafe</a>
+          <a href="proje-levent-restoran.html" data-i18n="qa_m_restoran">Restoran</a>
+          <a href="mobilya.html?tip=bar" data-i18n="qa_m_bar">Bar</a>
+          <a href="mobilya.html?mekan=dis" data-i18n="qa_m_otel">Otel ve teras</a>
+          <a href="mobilya.html?tip=okey" data-i18n="qa_m_okey">Okey salonu</a>
+          <a href="proje-florya-dis-klinigi.html" data-i18n="qa_m_klinik">Klinik</a>
+          <a href="celik-ev-modelleri.html" data-i18n="qa_m_konut">Konut ve villa</a>
+          <a href="proje-beypazari-ankara.html" data-i18n="qa_m_ticari">Ticari yapı</a>
+        </div>
+      </div>
+      <div class="nav-drop active" data-drop data-bolum="hizmet">
         <button type="button" class="nav-drop-btn" aria-expanded="false" data-i18n="nav_hizmetler">Hizmetler</button>
         <div class="nav-drop-menu">
+          <a href="faaliyet-alanlari.html" data-i18n="nav_services">Faaliyet Alanları</a>
           <a href="tadilat-fiyatlari.html" data-i18n="nav_tadilat">Tadilat ve Yenileme</a>
           <a href="mantolama-cephe-yalitimi.html" data-i18n="nav_mantolama">Mantolama ve Cephe</a>
           <a href="celik-ev-fiyatlari.html" data-i18n="nav_celik_fiyat">Çelik Ev Fiyatları</a>
           <a href="celik-ev-modelleri.html" data-i18n="nav_steel">Çelik Ev Modelleri</a>
-          <a href="kat-karsiligi-insaat.html" data-i18n="nav_kk">Kat Karşılığı İnşaat</a>
+          <a href="kat-karsiligi-insaat.html" aria-current="page" data-i18n="nav_kk">Kat Karşılığı İnşaat</a>
           <a href="havuz-yapim-maliyeti.html" data-i18n="nav_havuz">Havuz Yapımı</a>
           <a href="hafif-celik-vs-betonarme.html" data-i18n="nav_karsilastirma">Çelik mi Betonarme mi?</a>
         </div>
       </div>
-      <a href="medya-merkezi.html" data-i18n="nav_media">Medya Merkezi</a>
-      <a href="uluslararasi-vizyon.html" data-i18n="nav_international">Uluslararası Vizyon</a>
+      <a href="projeler.html" data-i18n="nav_projects">Projeler</a>
+      <div class="nav-drop" data-drop data-bolum="kurumsal">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" data-i18n="nav_corporate">Kurumsal</button>
+        <div class="nav-drop-menu">
+          <a href="kurumsal.html" data-i18n="nav_hakkimizda">Hakkımızda</a>
+          <a href="uluslararasi-vizyon.html" data-i18n="nav_international">Uluslararası Vizyon</a>
+          <a href="raporlar.html" data-i18n="nav_referanslar">Referanslar</a>
+          <a href="medya-merkezi.html" data-i18n="nav_media">Medya Merkezi</a>
+          <a href="foto-video.html" data-i18n="nav_foto">Foto & Video</a>
+        </div>
+      </div>
       <a href="iletisim.html" data-i18n="nav_contact">İletişim</a>
       <a class="mobile-only btn btn-primary" href="iletisim.html" data-i18n="cta">Teklif Talebi</a>
     </nav>
     <a class="cta-btn" href="iletisim.html" data-i18n="cta">Teklif Talebi</a>
   </div>
 </header>
+<!-- /QF:KABUK_UST -->
 
 <!-- HERO -->
 <section class="kk-hero">
@@ -320,7 +360,7 @@
           </ul>
         </div>
         <div>
-          <span style="font-size:var(--fs-xs);font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#0f172a;">Müteahhit</span>
+          <span style="font-size:var(--fs-xs);font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#2b2a28;">Müteahhit</span>
           <ul style="margin:8px 0 0;padding-left:18px;color:var(--muted);font-size:var(--fs-sm);line-height:1.8;">
             <li>Tüm inşaat finansmanını karşılar</li>
             <li>Proje, ruhsat ve teknik süreçleri yürütür</li>
@@ -558,43 +598,74 @@
   </div>
 </section>
 
-<footer class="footer">
+<!-- QF:KABUK_ALT -->
+<footer class="footer qa-alt">
   <div class="container">
-    <div class="footer-top">
-      <div class="reveal">
-        <picture><source srcset="assets/images/logo.webp" type="image/webp"><img class="footer-logo" src="assets/images/logo.png" alt="Aşkın Yapı"></picture>
+    <div class="qa-alt-ust">
+      <div class="qa-alt-marka">
+        <picture><source srcset="assets/images/logo.webp" type="image/webp"><img class="footer-logo" src="assets/images/logo.png" alt="Aşkın Yapı" style="filter:brightness(0) invert(1);"></picture>
         <p data-i18n="footer_desc">Aşkın İnşaat Mimarlık Yapı; konut, ticari yapı, çelik sistem, proje geliştirme ve uygulama süreçlerini tek çatı altında yöneten kurumsal bir yapıdır.</p>
+        <ul class="qa-alt-iletisim">
+          <li><a href="tel:+905320606612">+90 532 060 66 12 (TR)</a></li>
+          <li><a href="tel:+447882747808">+44 7882 747808 (UK)</a></li>
+          <li><a href="mailto:info@aurasonicofficial.co.uk">info@aurasonicofficial.co.uk</a></li>
+          <li>71–75 Shelton Street, Covent Garden, London</li>
+        </ul>
       </div>
       <div>
-        <h4 data-i18n="footer_menu">Hızlı Menü</h4>
+        <h4 data-i18n="nav_mobilya">Mobilya</h4>
         <ul>
-          <li><a href="kurumsal.html" data-i18n="nav_corporate">Kurumsal</a></li>
+          <li><a href="mobilya.html" data-i18n="nav_tumu">Tüm koleksiyon</a></li>
+          <li><a href="mobilya.html?tip=sandalye" data-i18n="qa_c_sandalye">Sandalyeler</a></li>
+          <li><a href="mobilya.html?tip=masa" data-i18n="qa_c_masa">Masalar</a></li>
+          <li><a href="mobilya.html?tip=bar" data-i18n="qa_c_bar">Bar tabureleri</a></li>
+          <li><a href="mobilya.html?tip=sedir" data-i18n="qa_c_sedir">Sedir ve koltuklar</a></li>
+          <li><a href="mobilya.html?mekan=dis" data-i18n="qa_b2_h">Bahçe & Teras</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="qa_mek_eyebrow">Mekânlar</h4>
+        <ul>
+          <li><a href="mobilya.html?tip=sandalye" data-i18n="qa_m_kafe">Kafe</a></li>
+          <li><a href="proje-levent-restoran.html" data-i18n="qa_m_restoran">Restoran</a></li>
+          <li><a href="mobilya.html?mekan=dis" data-i18n="qa_m_otel">Otel ve teras</a></li>
+          <li><a href="proje-florya-dis-klinigi.html" data-i18n="qa_m_klinik">Klinik</a></li>
+          <li><a href="celik-ev-modelleri.html" data-i18n="qa_m_konut">Konut ve villa</a></li>
+          <li><a href="proje-beypazari-ankara.html" data-i18n="qa_m_ticari">Ticari yapı</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="nav_hizmetler">Hizmetler</h4>
+        <ul>
           <li><a href="faaliyet-alanlari.html" data-i18n="nav_services">Faaliyet Alanları</a></li>
-          <li><a href="projeler.html" data-i18n="nav_projects">Projeler</a></li>
-          <li><a href="mobilya.html" data-i18n="nav_mobilya">Mobilya</a></li>
+          <li><a href="tadilat-fiyatlari.html" data-i18n="nav_tadilat">Tadilat ve Yenileme</a></li>
           <li><a href="celik-ev-modelleri.html" data-i18n="nav_steel">Çelik Ev Modelleri</a></li>
-          <li><a href="kat-karsiligi-insaat.html" style="color:var(--brand);font-weight:600;">Kat Karşılığı İnşaat</a></li>
+          <li><a href="kat-karsiligi-insaat.html" data-i18n="nav_kk">Kat Karşılığı İnşaat</a></li>
+          <li><a href="mantolama-cephe-yalitimi.html" data-i18n="nav_mantolama">Mantolama ve Cephe</a></li>
+          <li><a href="havuz-yapim-maliyeti.html" data-i18n="nav_havuz">Havuz Yapımı</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="nav_corporate">Kurumsal</h4>
+        <ul>
+          <li><a href="kurumsal.html" data-i18n="nav_hakkimizda">Hakkımızda</a></li>
+          <li><a href="projeler.html" data-i18n="nav_projects">Projeler</a></li>
+          <li><a href="uluslararasi-vizyon.html" data-i18n="nav_international">Uluslararası Vizyon</a></li>
           <li><a href="medya-merkezi.html" data-i18n="nav_media">Medya Merkezi</a></li>
           <li><a href="iletisim.html" data-i18n="nav_contact">İletişim</a></li>
         </ul>
       </div>
-      <div>
-        <h4 data-i18n="footer_contact">İletişim</h4>
-        <ul>
-          <li><a href="tel:+905320606612">+90 532 060 66 12 (TR)</a></li>
-          <li><a href="tel:+447882747808">+44 7882 747808 (UK)</a></li>
-          <li><a href="mailto:info@aurasonicofficial.co.uk">info@aurasonicofficial.co.uk</a></li>
-          <li>71–75 Shelton Street, Covent Garden, Londra, Birleşik Krallık</li>
-          <li>İsmetpaşa Mahallesi, Burmalıçeşme Sokak 90/A, Dikili, İzmir</li>
-        </ul>
-      </div>
     </div>
-    <div class="copyright" data-i18n="footer_copy">© 2026 Aşkın İnşaat Mimarlık Yapı. Tüm hakları saklıdır.</div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_copy">© 2026 Aşkın İnşaat Mimarlık Yapı. Tüm hakları saklıdır.</p>
+      <p data-i18n="topbar_locations">Türkiye · Birleşik Krallık</p>
+    </div>
   </div>
 </footer>
+<!-- /QF:KABUK_ALT -->
 
 <script src="assets/js/main.js?v=20260809f"></script>
-<script src="assets/js/i18n.js?v=20260809f"></script>
+<script src="assets/js/i18n.js?v=20261211k1"></script>
 <script>
 document.querySelectorAll('.faq-q').forEach(q => {
   q.addEventListener('click', () => {

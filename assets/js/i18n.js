@@ -64,7 +64,7 @@
       why_2_title: "Kanıtlanmış Referanslar", why_2_desc: "2011'den bu yana yüzlerce proje ve 100'ün üzerinde havuz uygulaması. Beypazarı gibi 1.35 milyon m² ölçeğinde proje deneyimi.",
       why_3_title: "Uluslararası Temsil", why_3_desc: "Türkiye ve Birleşik Krallık'ta kurumsal ofis varlığı. Yabancı yatırımcı ve ortaklar için tanıdık bir iş ortamı, Türkiye'de güçlü saha ağı.",
       footer_desc: "Aşkın İnşaat Mimarlık Yapı; konut, ticari yapı, çelik sistem, proje geliştirme ve uygulama süreçlerini tek çatı altında yöneten kurumsal bir yapıdır.",
-      footer_menu: "Hızlı Menü", footer_contact: "İletişim", footer_copy: "© 2025 Aşkın İnşaat Mimarlık Yapı. Tüm hakları saklıdır."
+      footer_menu: "Hızlı Menü", footer_contact: "İletişim", footer_copy: "© 2026 Aşkın İnşaat Mimarlık Yapı. Tüm hakları saklıdır."
     },
     en: {
       nav_hizmetler: "Services",
@@ -119,7 +119,7 @@
       why_2_title: "Proven References", why_2_desc: "Hundreds of projects and over 100 pool applications since 2011. Project experience at the scale of 1.35 million m² such as Beypazarı.",
       why_3_title: "International Representation", why_3_desc: "Corporate office presence in Turkey and the United Kingdom. A familiar business environment for foreign investors and partners, with a strong site network in Turkey.",
       footer_desc: "Aşkın İnşaat Mimarlık Yapı is a corporate entity managing residential, commercial, steel system, project development and implementation processes under one roof.",
-      footer_menu: "Quick Menu", footer_contact: "Contact", footer_copy: "© 2025 Aşkın İnşaat Mimarlık Yapı. All rights reserved."
+      footer_menu: "Quick Menu", footer_contact: "Contact", footer_copy: "© 2026 Aşkın İnşaat Mimarlık Yapı. All rights reserved."
     },
     de: {
       nav_hizmetler: "Leistungen",
@@ -174,7 +174,7 @@
       why_2_title: "Bewährte Referenzen", why_2_desc: "Hunderte von Projekten und über 100 Poolanwendungen seit 2011.",
       why_3_title: "Internationale Vertretung", why_3_desc: "Unternehmensstandorte in der Türkei und im Vereinigten Königreich.",
       footer_desc: "Aşkın İnşaat Mimarlık Yapı ist ein Unternehmen, das Wohn-, Gewerbe-, Stahlsystem-, Projektentwicklungs- und Ausführungsprozesse unter einem Dach verwaltet.",
-      footer_menu: "Schnellmenü", footer_contact: "Kontakt", footer_copy: "© 2025 Aşkın İnşaat Mimarlık Yapı. Alle Rechte vorbehalten."
+      footer_menu: "Schnellmenü", footer_contact: "Kontakt", footer_copy: "© 2026 Aşkın İnşaat Mimarlık Yapı. Alle Rechte vorbehalten."
     },
     fr: {
       nav_hizmetler: "Services",
@@ -229,7 +229,7 @@
       why_2_title: "Références Éprouvées", why_2_desc: "Des centaines de projets et plus de 100 applications de piscines depuis 2011.",
       why_3_title: "Représentation Internationale", why_3_desc: "Présence de bureaux en Turquie et au Royaume-Uni.",
       footer_desc: "Aşkın İnşaat Mimarlık Yapı est une entité gérant les processus résidentiels, commerciaux, en acier et de développement sous un même toit.",
-      footer_menu: "Menu Rapide", footer_contact: "Contact", footer_copy: "© 2025 Aşkın İnşaat Mimarlık Yapı. Tous droits réservés."
+      footer_menu: "Menu Rapide", footer_contact: "Contact", footer_copy: "© 2026 Aşkın İnşaat Mimarlık Yapı. Tous droits réservés."
     },
     it: {
       nav_hizmetler: "Servizi",
@@ -284,7 +284,7 @@
       why_2_title: "Referenze Comprovate", why_2_desc: "Centinaia di progetti e oltre 100 applicazioni piscine dal 2011.",
       why_3_title: "Rappresentanza Internazionale", why_3_desc: "Presenza di uffici aziendali in Turchia e nel Regno Unito.",
       footer_desc: "Aşkın İnşaat Mimarlık Yapı è un'entità aziendale che gestisce processi residenziali, commerciali, in acciaio e di sviluppo sotto un unico tetto.",
-      footer_menu: "Menu Rapido", footer_contact: "Contatto", footer_copy: "© 2025 Aşkın İnşaat Mimarlık Yapı. Tutti i diritti riservati."
+      footer_menu: "Menu Rapido", footer_contact: "Contatto", footer_copy: "© 2026 Aşkın İnşaat Mimarlık Yapı. Tutti i diritti riservati."
     },
     es: {
       nav_hizmetler: "Servicios",
@@ -339,7 +339,7 @@
       why_2_title: "Referencias Probadas", why_2_desc: "Cientos de proyectos y más de 100 aplicaciones de piscinas desde 2011.",
       why_3_title: "Representación Internacional", why_3_desc: "Presencia de oficinas corporativas en Turquía y el Reino Unido.",
       footer_desc: "Aşkın İnşaat Mimarlık Yapı es una entidad corporativa que gestiona procesos residenciales, comerciales, de acero y de desarrollo bajo un mismo techo.",
-      footer_menu: "Menú Rápido", footer_contact: "Contacto", footer_copy: "© 2025 Aşkın İnşaat Mimarlık Yapı. Todos los derechos reservados."
+      footer_menu: "Menú Rápido", footer_contact: "Contacto", footer_copy: "© 2026 Aşkın İnşaat Mimarlık Yapı. Todos los derechos reservados."
     },
     ar: {
       nav_hizmetler: "الخدمات",
@@ -394,7 +394,7 @@
       why_2_title: "مراجع موثوقة", why_2_desc: "مئات المشاريع وأكثر من 100 تطبيق مسابح منذ 2011.",
       why_3_title: "تمثيل دولي", why_3_desc: "حضور مكتبي مؤسسي في تركيا والمملكة المتحدة.",
       footer_desc: "أشكين إنشاات ميمارلق يابي كيان مؤسسي يدير عمليات سكنية وتجارية وفولاذية وتطوير مشاريع تحت سقف واحد.",
-      footer_menu: "قائمة سريعة", footer_contact: "اتصل بنا", footer_copy: "© 2025 أشكين إنشاات ميمارلق يابي. جميع الحقوق محفوظة."
+      footer_menu: "قائمة سريعة", footer_contact: "اتصل بنا", footer_copy: "© 2026 أشكين إنشاات ميمارلق يابي. جميع الحقوق محفوظة."
     },
     ru: {
       nav_hizmetler: "Услуги",
@@ -449,7 +449,7 @@
       why_2_title: "Подтверждённые референсы", why_2_desc: "Сотни проектов и более 100 применений бассейнов с 2011 года.",
       why_3_title: "Международное представительство", why_3_desc: "Корпоративное присутствие в Турции и Великобритании.",
       footer_desc: "Aşkın İnşaat Mimarlık Yapı — корпоративная структура, управляющая жилыми, коммерческими, стальными и строительными процессами под одной крышей.",
-      footer_menu: "Быстрое меню", footer_contact: "Контакт", footer_copy: "© 2025 Aşkın İnşaat Mimarlık Yapı. Все права защищены."
+      footer_menu: "Быстрое меню", footer_contact: "Контакт", footer_copy: "© 2026 Aşkın İnşaat Mimarlık Yapı. Все права защищены."
     }
   };
 
@@ -955,6 +955,12 @@
     qa_hik_p: { tr:"Fiyatlar, malzemeler ve süreçler: projeye başlamadan önce bilmeniz gerekenler.", en:"Prices, materials and processes: what to know before you start a project.", de:"Preise, Materialien und Abläufe: was Sie vor Projektbeginn wissen sollten.", fr:"Prix, matériaux et étapes : ce qu'il faut savoir avant de lancer un projet.", it:"Prezzi, materiali e processi: cosa sapere prima di iniziare un progetto.", es:"Precios, materiales y procesos: lo que conviene saber antes de empezar un proyecto.", ar:"الأسعار والمواد والمراحل: ما يجب معرفته قبل بدء المشروع.", ru:"Цены, материалы и этапы: что нужно знать до начала проекта." },
     qa_hik_btn: { tr:"Tüm yazılar", en:"All articles", de:"Alle Artikel", fr:"Tous les articles", it:"Tutti gli articoli", es:"Todos los artículos", ar:"كل المقالات", ru:"Все статьи" },
     qa_rehber: { tr:"Rehber", en:"Guide", de:"Ratgeber", fr:"Guide", it:"Guida", es:"Guía", ar:"دليل", ru:"Гид" },
+
+    // ---- ana sayfa QF düzeni (Eyes, 4 anahtar) ----
+    nav_tumu: { tr:"Tüm koleksiyon", en:"Full collection", de:"Gesamte Kollektion", fr:"Toute la collection", it:"Tutta la collezione", es:"Toda la colección", ar:"المجموعة الكاملة", ru:"Вся коллекция" },
+    nav_hakkimizda: { tr:"Hakkımızda", en:"About us", de:"Über uns", fr:"À propos", it:"Chi siamo", es:"Quiénes somos", ar:"من نحن", ru:"О нас" },
+    nav_referanslar: { tr:"Referanslar", en:"References", de:"Referenzen", fr:"Références", it:"Referenze", es:"Referencias", ar:"أعمالنا", ru:"Портфолио" },
+    nav_foto: { tr:"Foto & Video", en:"Photo & Video", de:"Foto & Video", fr:"Photo & vidéo", it:"Foto e video", es:"Foto y vídeo", ar:"صور وفيديو", ru:"Фото и видео" },
   };
   for (const key in EXTRA) {
     for (const lng in EXTRA[key]) {
