@@ -1,6 +1,22 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
+  <!-- Google tag (gtag.js) — 15 Ara 2026: portal yayınında (a4f5b08) düşmüştü, geri kondu -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-10888629695"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-10888629695');
+    /* Telefon / WhatsApp tıklaması → Ads dönüşümü (main.js ile aynı hedefler; ana sayfa main.js yüklemiyor) */
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+      if (!a) return;
+      var h = a.getAttribute('href') || '';
+      if (h.slice(0, 4) === 'tel:') gtag('event', 'conversion', { send_to: 'AW-10888629695/Bm8ACI2Th9IcEL-bjcgo' });
+      else if (h.indexOf('wa.me') > -1 || h.indexOf('api.whatsapp.com') > -1) gtag('event', 'conversion', { send_to: 'AW-10888629695/YpRPCJCTh9IcEL-bjcgo' });
+    }, true);
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AŞKIN GRUP — Yapı · Mimarlık · Çelik · Mobilya · Yat</title>
