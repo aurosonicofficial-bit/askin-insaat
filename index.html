@@ -51,7 +51,7 @@
     /* Quadrifoglio-style 100vh Ken Burns & Progress Bar */
     @keyframes kenBurnsZoom {
       0% { transform: scale(1); }
-      100% { transform: scale(1.07); }
+      100% { transform: scale(1.06); }
     }
     @keyframes slideProgress {
       0% { width: 0%; }
@@ -62,11 +62,13 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
+    /* 14 Ara 2026 Aşkın: "slayt geçişleri çok sert" → yumuşak üst üste geçiş */
     .portal-bg-layer {
       position: absolute;
       inset: 0;
       opacity: 0;
-      transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 0;
+      transition: opacity 1.6s cubic-bezier(0.45, 0, 0.55, 1);
       pointer-events: none;
       overflow: hidden;
     }
@@ -76,10 +78,19 @@
     }
     .portal-bg-layer.active {
       opacity: 1;
+      z-index: 2;
     }
-    .portal-bg-layer.active img {
-      animation: kenBurnsZoom 7s linear forwards;
+    .portal-bg-layer.leaving {
+      opacity: 1;
+      z-index: 1;
     }
+    .portal-bg-layer.active img,
+    .portal-bg-layer.leaving img {
+      animation: kenBurnsZoom 9s linear forwards;
+    }
+    #portal-hero-copy { transition: opacity 0.35s ease, transform 0.35s ease; }
+    #portal-hero-copy.portal-copy-out { opacity: 0; transform: translateY(-8px); }
+    #portal-hero-copy.animate-fade-up { animation-duration: 0.9s; }
 
     .portal-progress-bar {
       width: 0%;
@@ -756,7 +767,7 @@
          ------------------------------------------------------------------------ */
       const VALID_SITES = ['portal', 'yapi', 'mimarlik', 'celik', 'mobilya', 'yat'];
       function hashFor(site, page) {
-        if (site === 'portal') return '#/';
+        if (site === 'portal') return '';
         return '#/' + site + (page && page !== 'home' ? '/' + page : '');
       }
       function readHash() {
@@ -768,7 +779,7 @@
         state.site = site;
         state.page = page;
         state.mobileMenuOpen = false;
-        if (!fromHash && location.hash !== hashFor(site, page)) history.pushState(null, '', hashFor(site, page));
+        if (!fromHash && location.hash !== hashFor(site, page)) history.pushState(null, '', hashFor(site, page) || (location.pathname + location.search));
         renderAll();
         window.scrollTo({ top: 0, behavior: fromHash ? 'auto' : 'smooth' });
       }
@@ -2499,6 +2510,8 @@
          12. MASTER RENDER, SLIDER AUTOPLAY & EVENT DELEGATION
          ------------------------------------------------------------------------ */
       let portalTimer = null;
+      let portalLeaveTimer = null;
+      let portalCopyToken = 0;
       let portalPaused = false;
       let touchStartX = 0;
 
@@ -2523,13 +2536,21 @@
         const isEN = state.lang === 'EN';
         const active = PORTAL_DIVISIONS[nextIdx];
 
-        document.querySelectorAll('[data-portal-bg]').forEach((el, i) => {
-          el.classList.remove('active');
+        const layers = Array.from(document.querySelectorAll('[data-portal-bg]'));
+        layers.forEach((el, i) => {
+          const wasActive = el.classList.contains('active');
           if (i === nextIdx) {
-            void el.offsetWidth;
+            el.classList.remove('leaving');
             el.classList.add('active');
+          } else if (wasActive) {
+            el.classList.remove('active');
+            el.classList.add('leaving');
+          } else {
+            el.classList.remove('leaving');
           }
         });
+        clearTimeout(portalLeaveTimer);
+        portalLeaveTimer = setTimeout(() => layers.forEach((el) => el.classList.remove('leaving')), 1700);
 
         document.querySelectorAll('[data-portal-tab]').forEach((el, i) => {
           el.classList.remove('bg-white/10', 'portal-tab-active');
@@ -2540,7 +2561,10 @@
         });
 
         const copy = document.getElementById('portal-hero-copy');
-        if (copy) {
+        const copyToken = ++portalCopyToken;
+        if (copy) copy.classList.add('portal-copy-out');
+        if (copy) setTimeout(() => {
+          if (copyToken !== portalCopyToken) return;
           copy.classList.remove('animate-fade-up');
           void copy.offsetWidth;
           copy.innerHTML = `
@@ -2554,8 +2578,9 @@
               <button type="button" data-action="open-contact-modal" class="px-7 py-4 border border-white/40 text-white text-[11px] uppercase tracking-[0.18em] rounded-md hover:bg-white/10 transition-colors">${isEN ? 'Free Consultation' : 'Ücretsiz Keşif & Teklif'}</button>
             </div>
           `;
+          copy.classList.remove('portal-copy-out');
           copy.classList.add('animate-fade-up');
-        }
+        }, 380);
         startPortalAutoplay();
       }
 
@@ -2837,6 +2862,7 @@
 
       window.addEventListener('load', () => {
         loadCart();
+        if (location.hash === '#/' || location.hash === '#') history.replaceState(null, '', location.pathname + location.search);
         const h0 = readHash(); state.site = h0.site; state.page = h0.page;
         renderAll();
       });
