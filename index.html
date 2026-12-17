@@ -19,8 +19,8 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AŞKIN GRUP — Yapı · Mimarlık · Çelik · Mobilya · Yat</title>
-  <meta name="description" content="Aşkın Grup Holding Portalı: Aşkın Yapı, Aşkın Mimarlık, Aşkın Çelik, Aşkın Mobilya ve Aşkın Yat." />
+  <title>AŞKIN GRUP — Yapı · Mimarlık · Çelik · Mobilya · Yat · Teknoloji &amp; Medya</title>
+  <meta name="description" content="Aşkın Grup Holding Portalı: Aşkın Yapı, Aşkın Mimarlık, Aşkın Çelik, Aşkın Mobilya, Aşkın Yat ve Aşkın Teknoloji &amp; Medya (Aura Sonic Core, Aura Sonic)." />
   <meta name="theme-color" content="#0f1318" />
 
   <!-- Google Fonts: Cormorant Garamond (Editorial Serif) & Inter (Architectural Sans) -->
@@ -588,6 +588,25 @@
           img: 'assets/images/yat/noctis-40-dis.jpg',
           fallback: 'assets/images/yat/aureon-54-dis.jpg',
         },
+        {
+          num: '06', site: 'teknoloji',
+          titleTR: 'AŞKIN TEKNOLOJİ & MEDYA', subTR: 'Aura Sonic Core · Aura Sonic',
+          titleEN: 'AŞKIN TECHNOLOGY & MEDIA', subEN: 'Aura Sonic Core · Aura Sonic',
+          statTR: 'Süper Zekâ Ajanları · Müzik & Yayın',
+          statEN: 'Super-Intelligent Agents · Music & Broadcast',
+          metricTR: 'Aura Sonic Core · Aura Sonic',
+          metricEN: 'Aura Sonic Core · Aura Sonic',
+          headlineTR: 'Süper Zekâ Ajanları,\nMüzik & Yayın',
+          headlineEN: 'Super-Intelligent Agents,\nMusic & Broadcast',
+          descTR: 'Aura Sonic Core, işletmeler için insan onaylı süper zekâ ajanları kurar; kayıt, takip, içerik ve raporu tek düzende yürütür. Aura Sonic ise kendi müzik kataloğumuz ve gece gündüz yayındaki radyolarımızdır.',
+          descEN: 'Aura Sonic Core builds human-approved super-intelligent agents for businesses, running enquiries, follow-up, content and reporting in one system. Aura Sonic is our own music catalogue and our radio streams, on air day and night.',
+          img: 'assets/images/portal/slide-06-teknoloji.jpg',
+          fallback: 'assets/images/portal/slide-06-teknoloji.jpg',
+          external: [
+            { labelTR: 'Aura Sonic Core', labelEN: 'Aura Sonic Core', url: 'https://www.aurasonicofficial.co.uk/' },
+            { labelTR: 'Aura Sonic', labelEN: 'Aura Sonic', url: 'https://www.aurasonicofficial.com/' },
+          ],
+        },
       ];
 
       const REAL_PROJECTS = [
@@ -892,6 +911,15 @@
                 <button type="button" data-site="celik" data-page="home" class="hover:text-copper transition-colors">Aşkın Çelik</button>
                 <button type="button" data-site="mobilya" data-page="home" class="hover:text-copper transition-colors">Aşkın Mobilya</button>
                 <button type="button" data-site="yat" data-page="home" class="hover:text-copper transition-colors">Aşkın Yat</button>
+                <div class="relative group/tek">
+                  <button type="button" aria-haspopup="true" class="hover:text-copper transition-colors inline-flex items-center gap-1.5">Aşkın Teknoloji <span class="text-[9px] opacity-70">&#9662;</span></button>
+                  <div class="absolute left-1/2 -translate-x-1/2 top-full pt-3 opacity-0 invisible group-hover/tek:opacity-100 group-hover/tek:visible group-focus-within/tek:opacity-100 group-focus-within/tek:visible transition-all duration-200 z-50">
+                    <div class="min-w-[230px] bg-anthracite/95 backdrop-blur-md border border-white/15 rounded-md py-2 shadow-2xl normal-case tracking-normal">
+                      <a href="https://www.aurasonicofficial.co.uk/" target="_blank" rel="noopener" lang="en" class="block px-4 py-2.5 text-[12px] text-white/85 hover:text-copper hover:bg-white/5">Aura Sonic Core <span class="opacity-60">&nearr;</span><span class="block text-[10.5px] text-white/45 mt-0.5" lang="tr">Süper zekâ ajanları</span></a>
+                      <a href="https://www.aurasonicofficial.com/" target="_blank" rel="noopener" lang="en" class="block px-4 py-2.5 text-[12px] text-white/85 hover:text-copper hover:bg-white/5">Aura Sonic <span class="opacity-60">&nearr;</span><span class="block text-[10.5px] text-white/45 mt-0.5" lang="tr">Müzik &amp; radyo</span></a>
+                    </div>
+                  </div>
+                </div>
               </div>
               <div class="flex items-center gap-2.5 sm:gap-3">
                 <div class="flex items-center gap-1.5 text-[11px] tracking-[0.14em] border border-white/25 rounded-md px-2.5 py-1.5">
@@ -996,8 +1024,9 @@
             <${H} class="font-editorial text-5xl sm:text-6xl lg:text-[74px] font-normal leading-[1.03] tracking-tight whitespace-pre-line mb-5">${isEN ? d.headlineEN : d.headlineTR}</${H}>
             <p class="text-xs sm:text-sm font-light text-white/85 leading-relaxed max-w-xl mb-8">${isEN ? d.descEN : d.descTR}</p>
             <div class="flex flex-wrap items-center gap-4">
+              ${d.external ? d.external.map((x, k) => `<a href="${x.url}" target="_blank" rel="noopener" lang="en" class="${k === 0 ? 'px-8 py-4 bg-white text-anthracite font-semibold hover:bg-copper hover:text-white' : 'px-7 py-4 border border-white/40 text-white hover:bg-white/10'} text-[11px] uppercase tracking-[0.18em] rounded-md transition-all duration-300">${isEN ? x.labelEN : x.labelTR} &nearr;</a>`).join('') : `
               <button type="button" data-site="${d.site}" data-page="home" class="px-8 py-4 bg-white text-anthracite text-[11px] uppercase tracking-[0.18em] font-semibold rounded-md hover:bg-copper hover:text-white transition-all duration-300">${isEN ? 'Enter Site' : 'Siteye Gir'} &rarr;</button>
-              <button type="button" data-action="open-contact-modal" class="px-7 py-4 border border-white/40 text-white text-[11px] uppercase tracking-[0.18em] rounded-md hover:bg-white/10 transition-colors">${isEN ? 'Free Consultation' : 'Ücretsiz Keşif & Teklif'}</button>
+              <button type="button" data-action="open-contact-modal" class="px-7 py-4 border border-white/40 text-white text-[11px] uppercase tracking-[0.18em] rounded-md hover:bg-white/10 transition-colors">${isEN ? 'Free Consultation' : 'Ücretsiz Keşif & Teklif'}</button>`}
             </div>
           </div>`;
       }
@@ -1030,10 +1059,10 @@
               <div class="max-w-[1440px] mx-auto px-6 lg:px-12 pt-4 hidden lg:flex items-center gap-4 text-[10px] uppercase tracking-[0.28em] text-white/45">
                 <span>${isEN ? 'Group Companies' : 'Grup Şirketleri'}</span><span class="flex-1 h-px bg-white/10"></span>
               </div>
-              <div class="max-w-[1440px] mx-auto px-0 lg:px-6 grid grid-cols-2 lg:grid-cols-5">
+              <div class="max-w-[1440px] mx-auto px-0 lg:px-6 grid grid-cols-2 lg:grid-cols-6">
                 ${PORTAL_DIVISIONS.map((d, i) => `
                   <button type="button" data-portal-tab="${i}" data-portal-site="${d.site}"
-                    class="group relative text-left px-6 py-4 lg:py-5 transition-colors duration-700 ${i === 4 ? 'col-span-2 lg:col-span-1' : ''} ${i === state.activePortalIdx ? 'portal-tab-active' : ''}">
+                    class="group relative text-left px-6 py-4 lg:py-5 transition-colors duration-700  ${i === state.activePortalIdx ? 'portal-tab-active' : ''}">
                     <span class="portal-progress-bar absolute top-0 left-6 h-[2px] bg-copper"></span>
                     <span class="block text-[13px] lg:text-sm font-semibold tracking-[0.2em] ${i === state.activePortalIdx ? 'text-white' : 'text-white/70 group-hover:text-white'} transition-colors">${isEN ? d.titleEN : d.titleTR}</span>
                     <span class="hidden sm:flex items-center gap-2 mt-1.5 text-[11px] text-white/50 group-hover:text-copper transition-colors">${isEN ? d.subEN : d.subTR}<span class="opacity-0 group-hover:opacity-100 transition-opacity">&rarr;</span></span>
@@ -2369,6 +2398,8 @@
                 <button type="button" data-site="celik" data-page="home" class="text-left hover:text-white">Aşkın Çelik (10)</button>
                 <button type="button" data-site="mobilya" data-page="home" class="text-left hover:text-white">Aşkın Mobilya</button>
                 <button type="button" data-site="yat" data-page="home" class="text-left hover:text-white">Aşkın Yat (2027)</button>
+                <a href="https://www.aurasonicofficial.co.uk/" target="_blank" rel="noopener" class="text-left hover:text-white">Aura Sonic Core &nearr;</a>
+                <a href="https://www.aurasonicofficial.com/" target="_blank" rel="noopener" class="text-left hover:text-white">Aura Sonic &nearr;</a>
               </div>
             </div>
             <div class="max-w-[1440px] mx-auto px-6 lg:px-12 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] text-white/45">
@@ -2678,7 +2709,7 @@
       document.addEventListener('dblclick', (e) => {
         if (state.site !== 'portal') return;
         const tab = e.target.closest('[data-portal-tab]');
-        if (tab) navigateTo(tab.getAttribute('data-portal-site'), 'home');
+        if (tab) { const dv = PORTAL_DIVISIONS[Number(tab.getAttribute('data-portal-tab'))]; if (dv && dv.external) window.open(dv.external[0].url, '_blank', 'noopener'); else navigateTo(tab.getAttribute('data-portal-site'), 'home'); }
       });
 
       document.addEventListener('click', (e) => {
