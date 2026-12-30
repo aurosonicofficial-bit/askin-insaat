@@ -7,7 +7,9 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+    gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+  try { if (localStorage.getItem('cerez') === 'evet') gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'granted' }); } catch (e) {}
+  gtag('js', new Date());
     gtag('config', 'AW-10888629695'); gtag('config', 'G-ZKSX8R0YF4');
     /* Telefon / WhatsApp tıklaması → Ads dönüşümü (main.js ile aynı hedefler; ana sayfa main.js yüklemiyor) */
     document.addEventListener('click', function (e) {
@@ -2476,6 +2478,7 @@
             </div>
             <div class="max-w-[1440px] mx-auto px-6 lg:px-12 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-[11px] text-white/45">
               <p>&copy; 2026 AŞKIN GRUP. ${isEN ? 'All rights reserved.' : 'Tüm hakları saklıdır.'}</p>
+              <p><a href="/gizlilik.html" class="hover:text-white">${isEN ? 'Privacy and cookies' : 'Gizlilik ve çerezler'}</a></p>
               <p>Dikili, İzmir · Covent Garden, Londra WC2H 9JQ</p>
             </div>
           </div>
@@ -2994,5 +2997,6 @@
     })();
   </script>
 <script>(function(){try{var q=new URLSearchParams(location.search),b=q.get("biz");try{if(b==="1")localStorage.setItem("aysayma","1");if(b==="0")localStorage.removeItem("aysayma");if(localStorage.getItem("aysayma")==="1")return}catch(e){}if(navigator.doNotTrack==="1"||!navigator.sendBeacon)return;var h="";try{h=document.referrer?new URL(document.referrer).hostname:""}catch(e){}if(h===location.hostname)h="(ic)";navigator.sendBeacon("https://panel.aurasonicofficial.com/site/say",new Blob([JSON.stringify({s:"askinyapi",p:location.pathname.slice(0,120),r:h,u:[q.get("utm_source"),q.get("utm_medium"),q.get("utm_campaign")].filter(Boolean).join("|")})],{type:"text/plain"}))}catch(e){}})();</script>
+<script src="/assets/js/izin.js?v=20261230"></script>
 </body>
 </html>

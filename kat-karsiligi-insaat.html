@@ -7,6 +7,8 @@
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+  try { if (localStorage.getItem('cerez') === 'evet') gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'granted' }); } catch (e) {}
   gtag('js', new Date());
   gtag('config', 'AW-10888629695'); gtag('config', 'G-ZKSX8R0YF4');
 </script>
@@ -658,10 +660,12 @@
     </div>
     <div class="footer-bottom">
       <p data-i18n="footer_copy">© 2026 Aşkın İnşaat Mimarlık Yapı. Tüm hakları saklıdır.</p>
+      <p><a href="/gizlilik.html">Gizlilik ve çerezler / Privacy</a></p>
       <p data-i18n="topbar_locations">Türkiye · Birleşik Krallık</p>
     </div>
   </div>
 </footer>
+<script src="/assets/js/izin.js?v=20261230"></script>
 <!-- /QF:KABUK_ALT -->
 
 <script src="assets/js/main.js?v=20260809f"></script>
