@@ -95,8 +95,8 @@ for (const page of PAGES) {
 
   // 5) footer açıklama paragrafı
   html = html.replace(
-    '<p>Aşkın İnşaat Mimarlık Yapı; konut, ticari yapı, çelik sistem, proje geliştirme ve uygulama süreçlerini tek çatı altında yöneten kurumsal bir yapıdır.</p>',
-    '<p data-i18n="footer_desc">Aşkın İnşaat Mimarlık Yapı; konut, ticari yapı, çelik sistem, proje geliştirme ve uygulama süreçlerini tek çatı altında yöneten kurumsal bir yapıdır.</p>'
+    '<p>Aşkın Yapı İnşaat Mimarlık; konut, ticari yapı, çelik sistem, proje geliştirme ve uygulama süreçlerini tek çatı altında yöneten kurumsal bir yapıdır.</p>',
+    '<p data-i18n="footer_desc">Aşkın Yapı İnşaat Mimarlık; konut, ticari yapı, çelik sistem, proje geliştirme ve uygulama süreçlerini tek çatı altında yöneten kurumsal bir yapıdır.</p>'
   );
 
   // 6) footer başlıkları
@@ -105,8 +105,8 @@ for (const page of PAGES) {
 
   // 7) copyright
   html = html.replace(
-    '<div class="copyright">© 2025 Aşkın İnşaat Mimarlık Yapı. Tüm hakları saklıdır.</div>',
-    '<div class="copyright" data-i18n="footer_copy">© 2025 Aşkın İnşaat Mimarlık Yapı. Tüm hakları saklıdır.</div>'
+    '<div class="copyright">© 2025 Aşkın Yapı İnşaat Mimarlık. Tüm hakları saklıdır.</div>',
+    '<div class="copyright" data-i18n="footer_copy">© 2025 Aşkın Yapı İnşaat Mimarlık. Tüm hakları saklıdır.</div>'
   );
 
   // 8) i18n.js script'i (main.js'ten sonra; yoksa </body>'den önce)

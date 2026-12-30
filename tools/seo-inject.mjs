@@ -17,7 +17,7 @@ const MARK = 'data-seo-injected';
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'GeneralContractor',
-  name: 'Aşkın İnşaat Mimarlık Yapı',
+  name: 'Aşkın Yapı İnşaat Mimarlık',
   url: `${BASE}/`,
   image: OG_IMAGE,
   logo: `${BASE}/assets/images/logo.png`,
@@ -77,7 +77,7 @@ for (const file of files) {
 
   // --- SEO bloğu zaten varsa atla ---
   if (!html.includes(MARK)) {
-    const title = between(html, '<title>', '</title>') || 'Aşkın İnşaat Mimarlık Yapı';
+    const title = between(html, '<title>', '</title>') || 'Aşkın Yapı İnşaat Mimarlık';
     const desc =
       between(html, 'name="description" content="', '"') ||
       'İnşaat, mimarlık, çelik sistem yapı ve proje geliştirme.';
@@ -87,10 +87,10 @@ for (const file of files) {
 <!-- ${MARK} -->
 <link rel="canonical" href="${canonical}">
 <meta name="robots" content="index, follow">
-<meta name="author" content="Aşkın İnşaat Mimarlık Yapı">
+<meta name="author" content="Aşkın Yapı İnşaat Mimarlık">
 <meta name="geo.region" content="TR-35"><meta name="geo.placename" content="Dikili, İzmir">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Aşkın İnşaat Mimarlık Yapı">
+<meta property="og:site_name" content="Aşkın Yapı İnşaat Mimarlık">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:title" content="${title.replace(/"/g, '&quot;')}">
 <meta property="og:description" content="${desc.replace(/"/g, '&quot;')}">

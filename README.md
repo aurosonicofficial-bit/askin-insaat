@@ -1,4 +1,4 @@
-# Aşkın İnşaat Mimarlık Yapı — Kurumsal Web Sitesi
+# Aşkın Yapı İnşaat Mimarlık — Kurumsal Web Sitesi
 
 Tamamen statik HTML/CSS/JS ile hazırlanmış kurumsal site. Herhangi bir backend veya build aracı gerektirmez.
 

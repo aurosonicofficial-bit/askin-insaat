@@ -18,9 +18,9 @@ const MAPS = {
   'kurumsal.html': [
     ['kur_eyebrow', 'span', 'Kurumsal'],
     ['kur_h1', 'h1', 'Kurumsal yaklaşımımız; tasarım, uygulama ve teslim disiplinini aynı çerçevede yönetmeye dayanır.'],
-    ['kur_lead', 'p', 'Aşkın İnşaat Mimarlık Yapı, 2011\'den bu yana konut, ticari yapı, çelik sistem ve büyük ölçekli proje geliştirme alanlarında hizmet veren kurumsal bir yapı firmasıdır.'],
+    ['kur_lead', 'p', 'Aşkın Yapı İnşaat Mimarlık, 2011\'den bu yana konut, ticari yapı, çelik sistem ve büyük ölçekli proje geliştirme alanlarında hizmet veren kurumsal bir yapı firmasıdır.'],
     ['kur_profile_h', 'h2', 'Şirket Profili'],
-    ['kur_profile_p1', 'p', 'Aşkın İnşaat Mimarlık Yapı; proje sürecini yalnızca mimari üretim olarak değil, planlama, uygulama, saha koordinasyonu ve teslim yönetiminin bütünü olarak ele alır. Bu anlayış, her projeye özgü çözümler geliştirme kapasitemizin temelini oluşturur.'],
+    ['kur_profile_p1', 'p', 'Aşkın Yapı İnşaat Mimarlık; proje sürecini yalnızca mimari üretim olarak değil, planlama, uygulama, saha koordinasyonu ve teslim yönetiminin bütünü olarak ele alır. Bu anlayış, her projeye özgü çözümler geliştirme kapasitemizin temelini oluşturur.'],
     ['kur_profile_p2', 'p', 'Türkiye\'de İzmir / Dikili merkezli saha varlığımızı, Birleşik Krallık merkezli kurumsal temsil yapımızla destekliyor; ulusal ve uluslararası projelerde tek yetkili muhatap olarak hizmet veriyoruz.'],
     ['kur_profile_p3', 'p', 'Referans arşivimizde 2011–2025 dönemine yayılan konut projeleri, geniş ölçekli yerleşim alanları, AVM ve sosyal tesisler, çelik sistem yapılar ve 100\'ün üzerinde havuz uygulaması yer almaktadır.'],
     ['kur_mv_h', 'h3', 'Misyon ve Vizyon'],
@@ -106,7 +106,7 @@ const MAPS = {
   'iletisim.html': [
     ['ile_eyebrow', 'span', 'İletişim'],
     ['ile_h1', 'h1', 'Proje, teklif ve kurumsal görüşmeler için bizimle iletişime geçin.'],
-    ['ile_lead', 'p', 'Aşkın İnşaat Mimarlık Yapı ekibi olarak her projeye özel yaklaşım sergiliyoruz. Mesajınızı bırakın, en kısa sürede dönelim.'],
+    ['ile_lead', 'p', 'Aşkın Yapı İnşaat Mimarlık ekibi olarak her projeye özel yaklaşım sergiliyoruz. Mesajınızı bırakın, en kısa sürede dönelim.'],
     ['ile_form_h', 'h2', 'Mesaj Gönderin'],
     ['ile_lbl_name', 'label', 'Ad Soyad *'],
     ['ile_lbl_phone', 'label', 'Telefon'],
