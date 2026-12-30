@@ -563,6 +563,8 @@
             headers: { Accept: 'application/json' },
           });
           if (res.ok) {
+            // Google Ads: teklif/bayilik formu gerçekten gönderildiğinde say (iletişim sayfasındaki hedefle aynı)
+            if (typeof gtag === 'function') gtag('event', 'conversion', { send_to: 'AW-10888629695/WXq1CJOTh9IcEL-bjcgo' });
             formEl.reset();
             showToast(state.lang === 'EN' ? 'Request received! We will contact you shortly.' : 'Talebiniz alındı! En kısa sürede dönüş yapacağız.');
             if (btn) { btn.disabled = false; btn.textContent = prevText; }
