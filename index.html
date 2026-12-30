@@ -523,6 +523,7 @@
          3. WHATSAPP, FORMSPREE, CLIPBOARD & TOAST
          ------------------------------------------------------------------------ */
       function openWhatsApp(text) {
+        if (typeof gtag === 'function') gtag('event', 'conversion', { send_to: 'AW-10888629695/YpRPCJCTh9IcEL-bjcgo' });
         window.open(`https://wa.me/${CONTACT.waNumber}?text=${encodeURIComponent(text)}`, '_blank', 'noopener,noreferrer');
       }
 
